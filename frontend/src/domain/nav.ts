@@ -1,4 +1,5 @@
 import type { EntryRow } from '@/data/types'
+import { evaluateNavConfirmation } from '@/data/handoff-store'
 
 export const MODULE = 'nav'
 export const ENTITY = '导航策略'
@@ -15,6 +16,15 @@ export function validate(values: Record<string, string>): string[] {
 
 export function actionTarget(action: string): string | undefined {
   return ACTION_RULES[action]
+}
+
+// 交班后的「确认导航」必须通过批量追踪核对：
+// 只有本批允许交班的链及其确切落点（且稿件/链绑定一致）才能办结。
+// 返回 null 表示放行；返回字符串为拒绝原因。
+export function guardAction(action: string, row: EntryRow): string | null {
+  if (action !== OPERATION_TERM) return null
+  const decision = evaluateNavConfirmation(row)
+  return decision.ok ? null : decision.message ?? '导航确认未通过交班核对'
 }
 
 export function domainSnapshot(rows: EntryRow[]) {

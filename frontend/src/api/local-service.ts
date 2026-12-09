@@ -66,6 +66,14 @@ export function runAction(key: string, id: number, action: string): ActionResult
       return { ok: false, message: hold.message }
     }
   }
+  // 模块自定义动作守卫（当前用于导航策略的交班落点核对）。
+  const guard = (domainFor(key) as unknown as { guardAction?: (action: string, row: EntryRow) => string | null }).guardAction
+  if (typeof guard === 'function') {
+    const problem = guard(action, rows[index])
+    if (problem) {
+      return { ok: false, message: problem }
+    }
+  }
   const lastStatus = meta.statuses[meta.statuses.length - 1]
   const updated: EntryRow = {
     ...rows[index],

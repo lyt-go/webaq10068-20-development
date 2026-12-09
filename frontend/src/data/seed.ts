@@ -1,4 +1,5 @@
 import type { EntryRow } from './types'
+import { SCENARIO_REDIRECT_ROWS } from './redirect-scenario.generated'
 
 // 示例数据：首次打开时播种，之后浏览器里的改动优先，重置才会回到这份。
 export const SEED_ROWS: Record<string, EntryRow[]> = {
@@ -371,47 +372,9 @@ export const SEED_ROWS: Record<string, EntryRow[]> = {
       "备注": "Cookie策略样例3"
     }
   ],
-  "redirect": [
-    {
-      "id": 1,
-      "status": "草稿",
-      "pending": true,
-      "abnormal": false,
-      "起始URL": "重定向链样例1",
-      "跳转次数": "重定向链样例1",
-      "最终目标": "重定向链样例1",
-      "稿件标识": "重定向链样例1",
-      "经手编辑": "重定向链样例1",
-      "登记日期": "2026-09-01",
-      "备注": "重定向链样例1"
-    },
-    {
-      "id": 2,
-      "status": "待确认",
-      "pending": true,
-      "abnormal": true,
-      "起始URL": "重定向链样例2",
-      "跳转次数": "重定向链样例2",
-      "最终目标": "重定向链样例2",
-      "稿件标识": "重定向链样例2",
-      "经手编辑": "重定向链样例2",
-      "登记日期": "2026-09-02",
-      "备注": "重定向链样例2"
-    },
-    {
-      "id": 3,
-      "status": "已确认",
-      "pending": false,
-      "abnormal": false,
-      "起始URL": "重定向链样例3",
-      "跳转次数": "重定向链样例3",
-      "最终目标": "重定向链样例3",
-      "稿件标识": "重定向链样例3",
-      "经手编辑": "重定向链样例3",
-      "登记日期": "2026-09-03",
-      "备注": "重定向链样例3"
-    }
-  ],
+  // 重定向链模块：发布值班批量追踪演练场景的 140 条本机固定样例登记
+  // （由 tools/build-scenario.mjs 生成，含挑战批次 27 条与普通批次 3 条）。
+  "redirect": SCENARIO_REDIRECT_ROWS,
   "form": [
     {
       "id": 1,

@@ -1,4 +1,5 @@
 import { SEED_ROWS } from './seed'
+import { SCENARIO_ID, SCENARIO_REDIRECT_ROWS } from './redirect-scenario.generated'
 import type { EntryRow } from './types'
 
 // 本地持久化：数据放在 localStorage 里，刷新、关掉再打开都还在。
@@ -20,7 +21,14 @@ function readStorage(): Record<string, EntryRow[]> {
   }
   try {
     const parsed = JSON.parse(raw) as Record<string, EntryRow[]>
-    return { ...fallback, ...parsed }
+    const merged: Record<string, EntryRow[]> = { ...fallback, ...parsed }
+    // 旧版本浏览器里的 redirect 是 3 条占位样例；发布值班批量追踪需要 140 条固定演练登记。
+    const redirectRows = merged.redirect ?? []
+    if (!redirectRows.some((row) => row?.scenarioId === SCENARIO_ID)) {
+      merged.redirect = clone(SCENARIO_REDIRECT_ROWS)
+      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(merged))
+    }
+    return merged
   } catch {
     window.localStorage.setItem(STORAGE_KEY, JSON.stringify(fallback))
     return fallback

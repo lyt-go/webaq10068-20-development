@@ -1,0 +1,25 @@
+{
+  "checkedAt": "2026-12-09T16:59:47.371Z",
+  "app": "http://127.0.0.1:4173 (production preview)",
+  "totalRedirectRows": 140,
+  "challengeRows": 27,
+  "normalRows": 3,
+  "registryRows": 110,
+  "c26": {
+    "id": 26,
+    "status": "待确认",
+    "start": "http://127.0.0.1:8123/go/art26-desktop/start",
+    "expected": "http://127.0.0.1:8123/land/art26-desktop.html",
+    "doc": "ART-2026-026",
+    "entry": "desktop"
+  },
+  "c27": {
+    "id": 27,
+    "status": "待确认",
+    "start": "http://127.0.0.1:8123/go/art26-mobile/start",
+    "expected": "http://127.0.0.1:8123/land/art26-mobile.html",
+    "doc": "ART-2026-026",
+    "entry": "mobile"
+  },
+  "batchEntryButton": true
+}

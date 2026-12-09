@@ -1,0 +1,71 @@
+{
+  "mode": "manual",
+  "holdKeys": [
+    "c01",
+    "c02"
+  ],
+  "heldKeys": [],
+  "arrivalCounts": {
+    "c01": 1,
+    "c02": 1
+  },
+  "gateEvents": [
+    {
+      "seq": 1,
+      "perfMs": 1297.316,
+      "wall": "2026-12-09T16:56:04.685Z",
+      "event": "reset"
+    },
+    {
+      "seq": 2,
+      "perfMs": 1300.43,
+      "wall": "2026-12-09T16:56:04.688Z",
+      "event": "set-mode",
+      "mode": "manual",
+      "holdKeys": [
+        "c01",
+        "c02"
+      ]
+    },
+    {
+      "seq": 3,
+      "perfMs": 1332.267,
+      "wall": "2026-12-09T16:56:04.720Z",
+      "event": "arrive-hold",
+      "key": "c01",
+      "arrivalCount": 1
+    },
+    {
+      "seq": 4,
+      "perfMs": 1333.247,
+      "wall": "2026-12-09T16:56:04.721Z",
+      "event": "arrive-hold",
+      "key": "c02",
+      "arrivalCount": 1
+    },
+    {
+      "seq": 5,
+      "perfMs": 1353.772,
+      "wall": "2026-12-09T16:56:04.742Z",
+      "event": "release",
+      "key": "c01",
+      "reason": "manual-release"
+    },
+    {
+      "seq": 6,
+      "perfMs": 1353.825,
+      "wall": "2026-12-09T16:56:04.742Z",
+      "event": "release",
+      "key": "c02",
+      "reason": "manual-release"
+    },
+    {
+      "seq": 7,
+      "perfMs": 1353.856,
+      "wall": "2026-12-09T16:56:04.742Z",
+      "event": "manual-release-request"
+    }
+  ],
+  "requestCount": 81,
+  "drillRequestCount": 81
+}

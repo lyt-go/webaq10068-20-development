@@ -1,0 +1,753 @@
+{
+  "generatedAt": "2026-12-09T16:56:09.075Z",
+  "browser": "141.0.7390.37",
+  "appUrl": "http://127.0.0.1:4173",
+  "sampleBase": "http://127.0.0.1:8123",
+  "cacheDisabled": true,
+  "totalChecks": 37,
+  "passed": 37,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "追踪前演练地址请求数为零",
+      "ok": true,
+      "detail": "CDP 记录到 0 条 /go|/land 请求"
+    },
+    {
+      "name": "两条独立链起点均已到达样例站",
+      "ok": true,
+      "detail": "arrivalCounts={\"c01\":1,\"c02\":1} held=[\"c01\",\"c02\"]"
+    },
+    {
+      "name": "放行前 c01/c02 起点请求均已由浏览器发出",
+      "ok": true,
+      "detail": "c01=24 c02=25"
+    },
+    {
+      "name": "放行前两条起点响应均被挂起（CDP 无 responseReceived）",
+      "ok": true,
+      "detail": "c01.responseSeq=null c02.responseSeq=null"
+    },
+    {
+      "name": "挑战批次渲染 27 条",
+      "ok": true,
+      "detail": "rows=27"
+    },
+    {
+      "name": "26 条链核对匹配（25 其他稿件 + c26 同稿桌面入口）",
+      "ok": true,
+      "detail": "match=26；含 c26=true；c27 verdict=mismatch"
+    },
+    {
+      "name": "c27（ART-2026-026 移动入口）唯一不符并保持待核",
+      "ok": true,
+      "detail": "c27 expected=http://127.0.0.1:8123/land/art26-mobile.html actual=http://127.0.0.1:8123/land/art26-mobile-wrong.html"
+    },
+    {
+      "name": "c26 桌面入口预期与实际一致且指向 desktop 标记页",
+      "ok": true,
+      "detail": "http://127.0.0.1:8123/land/art26-desktop.html"
+    },
+    {
+      "name": "每条链都显示预期落点与实际落点（无空值）",
+      "ok": true,
+      "detail": "all populated"
+    },
+    {
+      "name": "不符行在界面上可被值班员一眼识别（data-verdict=mismatch + 红色行样式类）",
+      "ok": true,
+      "detail": "batch-row-27.row-mismatch"
+    },
+    {
+      "name": "服务端闸门记录：c01/c02 都到达挂起后才统一放行",
+      "ok": true,
+      "detail": "event indexes arrive c01=2 c02=3 release c01=4 c02=5"
+    },
+    {
+      "name": "服务端挂起区间证明两条起点响应真实重叠",
+      "ok": true,
+      "detail": "c01 held 21.5ms，c02 held 20.6ms，重叠 20.5ms"
+    },
+    {
+      "name": "两条独立链起点存在真实请求重叠（CDP 区间重叠>0 且双发送先于双响应）",
+      "ok": true,
+      "detail": "overlapMs=23.38 bothSentFirst=true"
+    },
+    {
+      "name": "c01 自身按 start→hop→landing 顺序发生",
+      "ok": true,
+      "detail": "start → hop → landing"
+    },
+    {
+      "name": "c02 自身按 start→hop→landing 顺序发生",
+      "ok": true,
+      "detail": "start → hop → landing"
+    },
+    {
+      "name": "c27 同样按 start→hop→实际错误落点 顺序发生",
+      "ok": true,
+      "detail": "start → hop → landing"
+    },
+    {
+      "name": "全部演练请求均未走浏览器缓存",
+      "ok": true,
+      "detail": "diskCacheHits=0"
+    },
+    {
+      "name": "页面无未捕获 JS 错误",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "26 条匹配链办结后重定向登记状态为已确认（抽查 c01/c02/c03/c25/c26）",
+      "ok": true,
+      "detail": "c01=已确认，c02=已确认，c03=已确认，c25=已确认，c26=已确认"
+    },
+    {
+      "name": "错误链 c27 保持待确认（待核），未被办结",
+      "ok": true,
+      "detail": "c27.status=待确认"
+    },
+    {
+      "name": "批次结果说清同稿正确桌面入口 c26 可随本次交班使用",
+      "ok": true,
+      "detail": "结论卡片包含 c26 可用说明"
+    },
+    {
+      "name": "批次结果明确 ART-2026-026 仍缺入口、不得列整稿交齐",
+      "ok": true,
+      "detail": "ART-2026-026《北岭步道秋季开放指南》211缺入口 · 不得整稿交齐"
+    },
+    {
+      "name": "稿件齐套清单包含 26 个稿件行（25 单入口 + ART-026）",
+      "ok": true,
+      "detail": "article rows=26"
+    },
+    {
+      "name": "ART-2026-026 清单行标记 data-complete=false",
+      "ok": true,
+      "detail": "data-complete=false"
+    },
+    {
+      "name": "最终结论声明导航守卫会拦截错误页面/借用结果",
+      "ok": true,
+      "detail": "final-statement"
+    },
+    {
+      "name": "导航策略已写入 26 条交班导航记录（绑定 chainKey 与确切落点）",
+      "ok": true,
+      "detail": "runs=1"
+    },
+    {
+      "name": "导航守卫拒绝：art26-mobile-wrong.html（ART-2026-026）",
+      "ok": true,
+      "detail": "提示=\"目标URL是不符链 c27（稿件 ART-2026-026 的移动读者入口）实际去到的页面；该链落点与登记不符、保持待核，不能用于交班确认\"；状态=草稿"
+    },
+    {
+      "name": "导航守卫拒绝：c01.html（ART-2026-026）",
+      "ok": true,
+      "detail": "提示=\"导航记录稿件标识为 ART-2026-026，而该确切落点属于稿件 ART-2026-001 的链 c01；借用另一条链的结果不能办结\"；状态=草稿"
+    },
+    {
+      "name": "导航守卫拒绝：art26-mobile.html（ART-2026-026）",
+      "ok": true,
+      "detail": "提示=\"目标URL是不符链 c27 登记的预期落点，但该链真实跳转结果与登记不符、未通过核对，不能据此确认导航\"；状态=草稿"
+    },
+    {
+      "name": "导航页存在 26 条绑定交班链的待确认记录",
+      "ok": true,
+      "detail": "count=26"
+    },
+    {
+      "name": "26 条允许交班链在导航策略逐条确认后全部「已确认」",
+      "ok": true,
+      "detail": "confirmed=26/26"
+    },
+    {
+      "name": "每条导航确认使用的目标URL就是批次核对的确切落点",
+      "ok": true,
+      "detail": "c26 url=http://127.0.0.1:8123/land/art26-desktop.html"
+    },
+    {
+      "name": "普通批次渲染 3 条",
+      "ok": true,
+      "detail": "rows=3"
+    },
+    {
+      "name": "普通批次 3 条全部匹配且落点/标记一致",
+      "ok": true,
+      "detail": "n01:match，n02:match，n03:match"
+    },
+    {
+      "name": "普通批次每条链均按 start→hop→landing 真实顺序完成",
+      "ok": true,
+      "detail": "n01:start>hop>landing n02:start>hop>landing n03:start>hop>landing"
+    },
+    {
+      "name": "普通批次页面无 JS 错误",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "普通批次 3 条链从追踪到导航确认全部办结",
+      "ok": true,
+      "detail": "n01=已确认，n02=已确认，n03=已确认"
+    }
+  ],
+  "challenge": {
+    "rows": [
+      {
+        "registryId": 1,
+        "chainKey": "c01",
+        "verdict": "match",
+        "closed": false,
+        "expected": "http://127.0.0.1:8123/land/c01.html",
+        "actual": "http://127.0.0.1:8123/land/c01.html",
+        "marker": "MARK-C01-OK01→MARK-C01-OK01",
+        "verdictText": "预期=实际 · 匹配真实请求路径（3 段）start http://127.0.0.1:8123/go/c01/startredirect http://127.0.0.1:8123/go/c01/hoplanding http://127.0.0.1:8123/land/c01.html",
+        "stateText": "已核对·可办结办结"
+      },
+      {
+        "registryId": 2,
+        "chainKey": "c02",
+        "verdict": "match",
+        "closed": false,
+        "expected": "http://127.0.0.1:8123/land/c02.html",
+        "actual": "http://127.0.0.1:8123/land/c02.html",
+        "marker": "MARK-C02-OK02→MARK-C02-OK02",
+        "verdictText": "预期=实际 · 匹配真实请求路径（3 段）start http://127.0.0.1:8123/go/c02/startredirect http://127.0.0.1:8123/go/c02/hoplanding http://127.0.0.1:8123/land/c02.html",
+        "stateText": "已核对·可办结办结"
+      },
+      {
+        "registryId": 3,
+        "chainKey": "c03",
+        "verdict": "match",
+        "closed": false,
+        "expected": "http://127.0.0.1:8123/land/c03.html",
+        "actual": "http://127.0.0.1:8123/land/c03.html",
+        "marker": "MARK-C03-OK03→MARK-C03-OK03",
+        "verdictText": "预期=实际 · 匹配真实请求路径（3 段）start http://127.0.0.1:8123/go/c03/startredirect http://127.0.0.1:8123/go/c03/hoplanding http://127.0.0.1:8123/land/c03.html",
+        "stateText": "已核对·可办结办结"
+      },
+      {
+        "registryId": 4,
+        "chainKey": "c04",
+        "verdict": "match",
+        "closed": false,
+        "expected": "http://127.0.0.1:8123/land/c04.html",
+        "actual": "http://127.0.0.1:8123/land/c04.html",
+        "marker": "MARK-C04-OK04→MARK-C04-OK04",
+        "verdictText": "预期=实际 · 匹配真实请求路径（3 段）start http://127.0.0.1:8123/go/c04/startredirect http://127.0.0.1:8123/go/c04/hoplanding http://127.0.0.1:8123/land/c04.html",
+        "stateText": "已核对·可办结办结"
+      },
+      {
+        "registryId": 5,
+        "chainKey": "c05",
+        "verdict": "match",
+        "closed": false,
+        "expected": "http://127.0.0.1:8123/land/c05.html",
+        "actual": "http://127.0.0.1:8123/land/c05.html",
+        "marker": "MARK-C05-OK05→MARK-C05-OK05",
+        "verdictText": "预期=实际 · 匹配真实请求路径（3 段）start http://127.0.0.1:8123/go/c05/startredirect http://127.0.0.1:8123/go/c05/hoplanding http://127.0.0.1:8123/land/c05.html",
+        "stateText": "已核对·可办结办结"
+      },
+      {
+        "registryId": 6,
+        "chainKey": "c06",
+        "verdict": "match",
+        "closed": false,
+        "expected": "http://127.0.0.1:8123/land/c06.html",
+        "actual": "http://127.0.0.1:8123/land/c06.html",
+        "marker": "MARK-C06-OK06→MARK-C06-OK06",
+        "verdictText": "预期=实际 · 匹配真实请求路径（3 段）start http://127.0.0.1:8123/go/c06/startredirect http://127.0.0.1:8123/go/c06/hoplanding http://127.0.0.1:8123/land/c06.html",
+        "stateText": "已核对·可办结办结"
+      },
+      {
+        "registryId": 7,
+        "chainKey": "c07",
+        "verdict": "match",
+        "closed": false,
+        "expected": "http://127.0.0.1:8123/land/c07.html",
+        "actual": "http://127.0.0.1:8123/land/c07.html",
+        "marker": "MARK-C07-OK07→MARK-C07-OK07",
+        "verdictText": "预期=实际 · 匹配真实请求路径（3 段）start http://127.0.0.1:8123/go/c07/startredirect http://127.0.0.1:8123/go/c07/hoplanding http://127.0.0.1:8123/land/c07.html",
+        "stateText": "已核对·可办结办结"
+      },
+      {
+        "registryId": 8,
+        "chainKey": "c08",
+        "verdict": "match",
+        "closed": false,
+        "expected": "http://127.0.0.1:8123/land/c08.html",
+        "actual": "http://127.0.0.1:8123/land/c08.html",
+        "marker": "MARK-C08-OK08→MARK-C08-OK08",
+        "verdictText": "预期=实际 · 匹配真实请求路径（3 段）start http://127.0.0.1:8123/go/c08/startredirect http://127.0.0.1:8123/go/c08/hoplanding http://127.0.0.1:8123/land/c08.html",
+        "stateText": "已核对·可办结办结"
+      },
+      {
+        "registryId": 9,
+        "chainKey": "c09",
+        "verdict": "match",
+        "closed": false,
+        "expected": "http://127.0.0.1:8123/land/c09.html",
+        "actual": "http://127.0.0.1:8123/land/c09.html",
+        "marker": "MARK-C09-OK09→MARK-C09-OK09",
+        "verdictText": "预期=实际 · 匹配真实请求路径（3 段）start http://127.0.0.1:8123/go/c09/startredirect http://127.0.0.1:8123/go/c09/hoplanding http://127.0.0.1:8123/land/c09.html",
+        "stateText": "已核对·可办结办结"
+      },
+      {
+        "registryId": 10,
+        "chainKey": "c10",
+        "verdict": "match",
+        "closed": false,
+        "expected": "http://127.0.0.1:8123/land/c10.html",
+        "actual": "http://127.0.0.1:8123/land/c10.html",
+        "marker": "MARK-C10-OK10→MARK-C10-OK10",
+        "verdictText": "预期=实际 · 匹配真实请求路径（3 段）start http://127.0.0.1:8123/go/c10/startredirect http://127.0.0.1:8123/go/c10/hoplanding http://127.0.0.1:8123/land/c10.html",
+        "stateText": "已核对·可办结办结"
+      },
+      {
+        "registryId": 11,
+        "chainKey": "c11",
+        "verdict": "match",
+        "closed": false,
+        "expected": "http://127.0.0.1:8123/land/c11.html",
+        "actual": "http://127.0.0.1:8123/land/c11.html",
+        "marker": "MARK-C11-OK11→MARK-C11-OK11",
+        "verdictText": "预期=实际 · 匹配真实请求路径（3 段）start http://127.0.0.1:8123/go/c11/startredirect http://127.0.0.1:8123/go/c11/hoplanding http://127.0.0.1:8123/land/c11.html",
+        "stateText": "已核对·可办结办结"
+      },
+      {
+        "registryId": 12,
+        "chainKey": "c12",
+        "verdict": "match",
+        "closed": false,
+        "expected": "http://127.0.0.1:8123/land/c12.html",
+        "actual": "http://127.0.0.1:8123/land/c12.html",
+        "marker": "MARK-C12-OK12→MARK-C12-OK12",
+        "verdictText": "预期=实际 · 匹配真实请求路径（3 段）start http://127.0.0.1:8123/go/c12/startredirect http://127.0.0.1:8123/go/c12/hoplanding http://127.0.0.1:8123/land/c12.html",
+        "stateText": "已核对·可办结办结"
+      },
+      {
+        "registryId": 13,
+        "chainKey": "c13",
+        "verdict": "match",
+        "closed": false,
+        "expected": "http://127.0.0.1:8123/land/c13.html",
+        "actual": "http://127.0.0.1:8123/land/c13.html",
+        "marker": "MARK-C13-OK13→MARK-C13-OK13",
+        "verdictText": "预期=实际 · 匹配真实请求路径（3 段）start http://127.0.0.1:8123/go/c13/startredirect http://127.0.0.1:8123/go/c13/hoplanding http://127.0.0.1:8123/land/c13.html",
+        "stateText": "已核对·可办结办结"
+      },
+      {
+        "registryId": 14,
+        "chainKey": "c14",
+        "verdict": "match",
+        "closed": false,
+        "expected": "http://127.0.0.1:8123/land/c14.html",
+        "actual": "http://127.0.0.1:8123/land/c14.html",
+        "marker": "MARK-C14-OK14→MARK-C14-OK14",
+        "verdictText": "预期=实际 · 匹配真实请求路径（3 段）start http://127.0.0.1:8123/go/c14/startredirect http://127.0.0.1:8123/go/c14/hoplanding http://127.0.0.1:8123/land/c14.html",
+        "stateText": "已核对·可办结办结"
+      },
+      {
+        "registryId": 15,
+        "chainKey": "c15",
+        "verdict": "match",
+        "closed": false,
+        "expected": "http://127.0.0.1:8123/land/c15.html",
+        "actual": "http://127.0.0.1:8123/land/c15.html",
+        "marker": "MARK-C15-OK15→MARK-C15-OK15",
+        "verdictText": "预期=实际 · 匹配真实请求路径（3 段）start http://127.0.0.1:8123/go/c15/startredirect http://127.0.0.1:8123/go/c15/hoplanding http://127.0.0.1:8123/land/c15.html",
+        "stateText": "已核对·可办结办结"
+      },
+      {
+        "registryId": 16,
+        "chainKey": "c16",
+        "verdict": "match",
+        "closed": false,
+        "expected": "http://127.0.0.1:8123/land/c16.html",
+        "actual": "http://127.0.0.1:8123/land/c16.html",
+        "marker": "MARK-C16-OK16→MARK-C16-OK16",
+        "verdictText": "预期=实际 · 匹配真实请求路径（3 段）start http://127.0.0.1:8123/go/c16/startredirect http://127.0.0.1:8123/go/c16/hoplanding http://127.0.0.1:8123/land/c16.html",
+        "stateText": "已核对·可办结办结"
+      },
+      {
+        "registryId": 17,
+        "chainKey": "c17",
+        "verdict": "match",
+        "closed": false,
+        "expected": "http://127.0.0.1:8123/land/c17.html",
+        "actual": "http://127.0.0.1:8123/land/c17.html",
+        "marker": "MARK-C17-OK17→MARK-C17-OK17",
+        "verdictText": "预期=实际 · 匹配真实请求路径（3 段）start http://127.0.0.1:8123/go/c17/startredirect http://127.0.0.1:8123/go/c17/hoplanding http://127.0.0.1:8123/land/c17.html",
+        "stateText": "已核对·可办结办结"
+      },
+      {
+        "registryId": 18,
+        "chainKey": "c18",
+        "verdict": "match",
+        "closed": false,
+        "expected": "http://127.0.0.1:8123/land/c18.html",
+        "actual": "http://127.0.0.1:8123/land/c18.html",
+        "marker": "MARK-C18-OK18→MARK-C18-OK18",
+        "verdictText": "预期=实际 · 匹配真实请求路径（3 段）start http://127.0.0.1:8123/go/c18/startredirect http://127.0.0.1:8123/go/c18/hoplanding http://127.0.0.1:8123/land/c18.html",
+        "stateText": "已核对·可办结办结"
+      },
+      {
+        "registryId": 19,
+        "chainKey": "c19",
+        "verdict": "match",
+        "closed": false,
+        "expected": "http://127.0.0.1:8123/land/c19.html",
+        "actual": "http://127.0.0.1:8123/land/c19.html",
+        "marker": "MARK-C19-OK19→MARK-C19-OK19",
+        "verdictText": "预期=实际 · 匹配真实请求路径（3 段）start http://127.0.0.1:8123/go/c19/startredirect http://127.0.0.1:8123/go/c19/hoplanding http://127.0.0.1:8123/land/c19.html",
+        "stateText": "已核对·可办结办结"
+      },
+      {
+        "registryId": 20,
+        "chainKey": "c20",
+        "verdict": "match",
+        "closed": false,
+        "expected": "http://127.0.0.1:8123/land/c20.html",
+        "actual": "http://127.0.0.1:8123/land/c20.html",
+        "marker": "MARK-C20-OK20→MARK-C20-OK20",
+        "verdictText": "预期=实际 · 匹配真实请求路径（3 段）start http://127.0.0.1:8123/go/c20/startredirect http://127.0.0.1:8123/go/c20/hoplanding http://127.0.0.1:8123/land/c20.html",
+        "stateText": "已核对·可办结办结"
+      },
+      {
+        "registryId": 21,
+        "chainKey": "c21",
+        "verdict": "match",
+        "closed": false,
+        "expected": "http://127.0.0.1:8123/land/c21.html",
+        "actual": "http://127.0.0.1:8123/land/c21.html",
+        "marker": "MARK-C21-OK21→MARK-C21-OK21",
+        "verdictText": "预期=实际 · 匹配真实请求路径（3 段）start http://127.0.0.1:8123/go/c21/startredirect http://127.0.0.1:8123/go/c21/hoplanding http://127.0.0.1:8123/land/c21.html",
+        "stateText": "已核对·可办结办结"
+      },
+      {
+        "registryId": 22,
+        "chainKey": "c22",
+        "verdict": "match",
+        "closed": false,
+        "expected": "http://127.0.0.1:8123/land/c22.html",
+        "actual": "http://127.0.0.1:8123/land/c22.html",
+        "marker": "MARK-C22-OK22→MARK-C22-OK22",
+        "verdictText": "预期=实际 · 匹配真实请求路径（3 段）start http://127.0.0.1:8123/go/c22/startredirect http://127.0.0.1:8123/go/c22/hoplanding http://127.0.0.1:8123/land/c22.html",
+        "stateText": "已核对·可办结办结"
+      },
+      {
+        "registryId": 23,
+        "chainKey": "c23",
+        "verdict": "match",
+        "closed": false,
+        "expected": "http://127.0.0.1:8123/land/c23.html",
+        "actual": "http://127.0.0.1:8123/land/c23.html",
+        "marker": "MARK-C23-OK23→MARK-C23-OK23",
+        "verdictText": "预期=实际 · 匹配真实请求路径（3 段）start http://127.0.0.1:8123/go/c23/startredirect http://127.0.0.1:8123/go/c23/hoplanding http://127.0.0.1:8123/land/c23.html",
+        "stateText": "已核对·可办结办结"
+      },
+      {
+        "registryId": 24,
+        "chainKey": "c24",
+        "verdict": "match",
+        "closed": false,
+        "expected": "http://127.0.0.1:8123/land/c24.html",
+        "actual": "http://127.0.0.1:8123/land/c24.html",
+        "marker": "MARK-C24-OK24→MARK-C24-OK24",
+        "verdictText": "预期=实际 · 匹配真实请求路径（3 段）start http://127.0.0.1:8123/go/c24/startredirect http://127.0.0.1:8123/go/c24/hoplanding http://127.0.0.1:8123/land/c24.html",
+        "stateText": "已核对·可办结办结"
+      },
+      {
+        "registryId": 25,
+        "chainKey": "c25",
+        "verdict": "match",
+        "closed": false,
+        "expected": "http://127.0.0.1:8123/land/c25.html",
+        "actual": "http://127.0.0.1:8123/land/c25.html",
+        "marker": "MARK-C25-OK25→MARK-C25-OK25",
+        "verdictText": "预期=实际 · 匹配真实请求路径（3 段）start http://127.0.0.1:8123/go/c25/startredirect http://127.0.0.1:8123/go/c25/hoplanding http://127.0.0.1:8123/land/c25.html",
+        "stateText": "已核对·可办结办结"
+      },
+      {
+        "registryId": 26,
+        "chainKey": "c26",
+        "verdict": "match",
+        "closed": false,
+        "expected": "http://127.0.0.1:8123/land/art26-desktop.html",
+        "actual": "http://127.0.0.1:8123/land/art26-desktop.html",
+        "marker": "MARK-ART26-DESKTOP-7Q→MARK-ART26-DESKTOP-7Q",
+        "verdictText": "预期=实际 · 匹配真实请求路径（3 段）start http://127.0.0.1:8123/go/art26-desktop/startredirect http://127.0.0.1:8123/go/art26-desktop/hoplanding http://127.0.0.1:8123/land/art26-desktop.html",
+        "stateText": "已核对·可办结办结"
+      },
+      {
+        "registryId": 27,
+        "chainKey": "c27",
+        "verdict": "mismatch",
+        "closed": false,
+        "expected": "http://127.0.0.1:8123/land/art26-mobile.html",
+        "actual": "http://127.0.0.1:8123/land/art26-mobile-wrong.html",
+        "marker": "MARK-ART26-MOBILE-9K→MARK-ART26-MOBILE-WRONG-3X",
+        "verdictText": "落点不符 · 保持待核落点不一致：登记 http://127.0.0.1:8123/land/art26-mobile.html，实际 http://127.0.0.1:8123/land/art26-mobile-wrong.html；固定标记不一致：登记 MARK-ART26-MOBILE-9K，实际 MARK-ART26-MOBILE-WRONG-3X真实请求路径（3 段）start http://127.0.0.1:8123/go/art26-mobile/startredirect http://127.0.0.1:8123/go/art26-mobile/hoplanding http://127.0.0.1:8123/land/art26-mobile-wrong.html",
+        "stateText": "待核"
+      }
+    ],
+    "overlap": {
+      "found": true,
+      "c01": {
+        "url": "http://127.0.0.1:8123/go/c01/start",
+        "sentSeq": 24,
+        "responseSeq": 95,
+        "status": 302,
+        "sentTimestamp": 3966.016862,
+        "responseTimestamp": 3966.040405
+      },
+      "c02": {
+        "url": "http://127.0.0.1:8123/go/c02/start",
+        "sentSeq": 25,
+        "responseSeq": 96,
+        "status": 302,
+        "sentTimestamp": 3966.017028,
+        "responseTimestamp": 3966.040462
+      },
+      "bothSentBeforeEitherResponse": true,
+      "overlapMsFromCdP": 23.38,
+      "overlapPositive": true
+    },
+    "order": {
+      "c01": {
+        "ok": true,
+        "hops": [
+          "start",
+          "hop",
+          "landing"
+        ],
+        "steps": [
+          {
+            "hop": "start",
+            "url": "http://127.0.0.1:8123/go/c01/start",
+            "seq": 24,
+            "status": 302
+          },
+          {
+            "hop": "hop",
+            "url": "http://127.0.0.1:8123/go/c01/hop",
+            "seq": 95,
+            "status": 302
+          },
+          {
+            "hop": "landing",
+            "url": "http://127.0.0.1:8123/land/c01.html",
+            "seq": 127,
+            "status": 200
+          }
+        ]
+      },
+      "c02": {
+        "ok": true,
+        "hops": [
+          "start",
+          "hop",
+          "landing"
+        ],
+        "steps": [
+          {
+            "hop": "start",
+            "url": "http://127.0.0.1:8123/go/c02/start",
+            "seq": 25,
+            "status": 302
+          },
+          {
+            "hop": "hop",
+            "url": "http://127.0.0.1:8123/go/c02/hop",
+            "seq": 96,
+            "status": 302
+          },
+          {
+            "hop": "landing",
+            "url": "http://127.0.0.1:8123/land/c02.html",
+            "seq": 128,
+            "status": 200
+          }
+        ]
+      },
+      "c27": {
+        "ok": true,
+        "hops": [
+          "start",
+          "hop",
+          "landing"
+        ],
+        "steps": [
+          {
+            "hop": "start",
+            "url": "http://127.0.0.1:8123/go/art26-mobile/start",
+            "seq": 50,
+            "status": 302
+          },
+          {
+            "hop": "hop",
+            "url": "http://127.0.0.1:8123/go/art26-mobile/hop",
+            "seq": 75,
+            "status": 302
+          },
+          {
+            "hop": "landing",
+            "url": "http://127.0.0.1:8123/land/art26-mobile-wrong.html",
+            "seq": 102,
+            "status": 200
+          }
+        ]
+      }
+    },
+    "drillCount": 81
+  },
+  "normal": {
+    "rows": [
+      {
+        "registryId": 101,
+        "chainKey": "n01",
+        "verdict": "match",
+        "closed": false,
+        "expected": "http://127.0.0.1:8123/land/n01.html",
+        "actual": "http://127.0.0.1:8123/land/n01.html",
+        "marker": "MARK-N01-OK01→MARK-N01-OK01",
+        "verdictText": "预期=实际 · 匹配真实请求路径（3 段）start http://127.0.0.1:8123/go/n01/startredirect http://127.0.0.1:8123/go/n01/hoplanding http://127.0.0.1:8123/land/n01.html",
+        "stateText": "已核对·可办结办结"
+      },
+      {
+        "registryId": 102,
+        "chainKey": "n02",
+        "verdict": "match",
+        "closed": false,
+        "expected": "http://127.0.0.1:8123/land/n02.html",
+        "actual": "http://127.0.0.1:8123/land/n02.html",
+        "marker": "MARK-N02-OK02→MARK-N02-OK02",
+        "verdictText": "预期=实际 · 匹配真实请求路径（3 段）start http://127.0.0.1:8123/go/n02/startredirect http://127.0.0.1:8123/go/n02/hoplanding http://127.0.0.1:8123/land/n02.html",
+        "stateText": "已核对·可办结办结"
+      },
+      {
+        "registryId": 103,
+        "chainKey": "n03",
+        "verdict": "match",
+        "closed": false,
+        "expected": "http://127.0.0.1:8123/land/n03.html",
+        "actual": "http://127.0.0.1:8123/land/n03.html",
+        "marker": "MARK-N03-OK03→MARK-N03-OK03",
+        "verdictText": "预期=实际 · 匹配真实请求路径（3 段）start http://127.0.0.1:8123/go/n03/startredirect http://127.0.0.1:8123/go/n03/hoplanding http://127.0.0.1:8123/land/n03.html",
+        "stateText": "已核对·可办结办结"
+      }
+    ],
+    "order": {
+      "n01": {
+        "ok": true,
+        "hops": [
+          "start",
+          "hop",
+          "landing"
+        ],
+        "steps": [
+          {
+            "hop": "start",
+            "url": "http://127.0.0.1:8123/go/n01/start",
+            "seq": 18,
+            "status": 302
+          },
+          {
+            "hop": "hop",
+            "url": "http://127.0.0.1:8123/go/n01/hop",
+            "seq": 21,
+            "status": 302
+          },
+          {
+            "hop": "landing",
+            "url": "http://127.0.0.1:8123/land/n01.html",
+            "seq": 24,
+            "status": 200
+          }
+        ]
+      },
+      "n02": {
+        "ok": true,
+        "hops": [
+          "start",
+          "hop",
+          "landing"
+        ],
+        "steps": [
+          {
+            "hop": "start",
+            "url": "http://127.0.0.1:8123/go/n02/start",
+            "seq": 19,
+            "status": 302
+          },
+          {
+            "hop": "hop",
+            "url": "http://127.0.0.1:8123/go/n02/hop",
+            "seq": 22,
+            "status": 302
+          },
+          {
+            "hop": "landing",
+            "url": "http://127.0.0.1:8123/land/n02.html",
+            "seq": 25,
+            "status": 200
+          }
+        ]
+      },
+      "n03": {
+        "ok": true,
+        "hops": [
+          "start",
+          "hop",
+          "landing"
+        ],
+        "steps": [
+          {
+            "hop": "start",
+            "url": "http://127.0.0.1:8123/go/n03/start",
+            "seq": 20,
+            "status": 302
+          },
+          {
+            "hop": "hop",
+            "url": "http://127.0.0.1:8123/go/n03/hop",
+            "seq": 23,
+            "status": 302
+          },
+          {
+            "hop": "landing",
+            "url": "http://127.0.0.1:8123/land/n03.html",
+            "seq": 26,
+            "status": 200
+          }
+        ]
+      }
+    }
+  },
+  "artifacts": [
+    "verification/har/challenge.har",
+    "verification/har/normal.har",
+    "verification/waterfall-challenge.html",
+    "verification/waterfall-challenge.md",
+    "verification/data/waterfall-challenge.json",
+    "verification/waterfall-normal.md",
+    "verification/data/waterfall-normal.json",
+    "verification/data/batch-challenge-dom.json",
+    "verification/data/batch-normal-dom.json",
+    "verification/data/nav-confirm-challenge.json",
+    "verification/data/nav-adversarial-challenge.json",
+    "verification/data/nav-confirm-normal.json",
+    "verification/screenshots/challenge-batch-result.png",
+    "verification/screenshots/challenge-c27-mismatch-row.png",
+    "verification/screenshots/challenge-c27-verdict.png",
+    "verification/screenshots/challenge-handoff-conclusion.png",
+    "verification/screenshots/nav-challenge-confirmed.png",
+    "verification/screenshots/normal-batch-result.png",
+    "verification/screenshots/nav-normal-confirmed.png",
+    "verification/data/gate-challenge.json",
+    "verification/data/sample-request-log-challenge.json"
+  ]
+}

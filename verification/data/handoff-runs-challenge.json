@@ -1,0 +1,1272 @@
+[
+  {
+    "runId": "BATCH-CHALLENGE-mxgddsqw",
+    "batchKey": "challenge",
+    "batchName": "挑战批次（27 条）",
+    "createdAt": "2026-12-09T16:56:04.808Z",
+    "items": [
+      {
+        "chainKey": "c01",
+        "registryId": 1,
+        "batchKey": "challenge",
+        "runId": "BATCH-CHALLENGE-mxgddsqw",
+        "docId": "ART-2026-001",
+        "articleTitle": "《北岭步道秋季巡检通讯》",
+        "entryKind": "standard",
+        "entryLabel": "读者入口",
+        "startUrl": "http://127.0.0.1:8123/go/c01/start",
+        "expectedLanding": "http://127.0.0.1:8123/land/c01.html",
+        "marker": "MARK-C01-OK01",
+        "exactLanding": "http://127.0.0.1:8123/land/c01.html",
+        "actualMarker": "MARK-C01-OK01",
+        "verdict": "match",
+        "hops": [
+          {
+            "url": "http://127.0.0.1:8123/go/c01/start",
+            "kind": "start",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/go/c01/hop",
+            "kind": "redirect",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/land/c01.html",
+            "kind": "landing",
+            "status": 302
+          }
+        ],
+        "durationMs": 87.6,
+        "closed": true
+      },
+      {
+        "chainKey": "c02",
+        "registryId": 2,
+        "batchKey": "challenge",
+        "runId": "BATCH-CHALLENGE-mxgddsqw",
+        "docId": "ART-2026-002",
+        "articleTitle": "《河谷观景台开放公告》",
+        "entryKind": "standard",
+        "entryLabel": "读者入口",
+        "startUrl": "http://127.0.0.1:8123/go/c02/start",
+        "expectedLanding": "http://127.0.0.1:8123/land/c02.html",
+        "marker": "MARK-C02-OK02",
+        "exactLanding": "http://127.0.0.1:8123/land/c02.html",
+        "actualMarker": "MARK-C02-OK02",
+        "verdict": "match",
+        "hops": [
+          {
+            "url": "http://127.0.0.1:8123/go/c02/start",
+            "kind": "start",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/go/c02/hop",
+            "kind": "redirect",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/land/c02.html",
+            "kind": "landing",
+            "status": 302
+          }
+        ],
+        "durationMs": 88.2,
+        "closed": true
+      },
+      {
+        "chainKey": "c03",
+        "registryId": 3,
+        "batchKey": "challenge",
+        "runId": "BATCH-CHALLENGE-mxgddsqw",
+        "docId": "ART-2026-003",
+        "articleTitle": "《松涛林道养护报告》",
+        "entryKind": "standard",
+        "entryLabel": "读者入口",
+        "startUrl": "http://127.0.0.1:8123/go/c03/start",
+        "expectedLanding": "http://127.0.0.1:8123/land/c03.html",
+        "marker": "MARK-C03-OK03",
+        "exactLanding": "http://127.0.0.1:8123/land/c03.html",
+        "actualMarker": "MARK-C03-OK03",
+        "verdict": "match",
+        "hops": [
+          {
+            "url": "http://127.0.0.1:8123/go/c03/start",
+            "kind": "start",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/go/c03/hop",
+            "kind": "redirect",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/land/c03.html",
+            "kind": "landing",
+            "status": 302
+          }
+        ],
+        "durationMs": 41.2,
+        "closed": true
+      },
+      {
+        "chainKey": "c04",
+        "registryId": 4,
+        "batchKey": "challenge",
+        "runId": "BATCH-CHALLENGE-mxgddsqw",
+        "docId": "ART-2026-004",
+        "articleTitle": "《湖滨栈道修缮纪实》",
+        "entryKind": "standard",
+        "entryLabel": "读者入口",
+        "startUrl": "http://127.0.0.1:8123/go/c04/start",
+        "expectedLanding": "http://127.0.0.1:8123/land/c04.html",
+        "marker": "MARK-C04-OK04",
+        "exactLanding": "http://127.0.0.1:8123/land/c04.html",
+        "actualMarker": "MARK-C04-OK04",
+        "verdict": "match",
+        "hops": [
+          {
+            "url": "http://127.0.0.1:8123/go/c04/start",
+            "kind": "start",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/go/c04/hop",
+            "kind": "redirect",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/land/c04.html",
+            "kind": "landing",
+            "status": 302
+          }
+        ],
+        "durationMs": 32.8,
+        "closed": true
+      },
+      {
+        "chainKey": "c05",
+        "registryId": 5,
+        "batchKey": "challenge",
+        "runId": "BATCH-CHALLENGE-mxgddsqw",
+        "docId": "ART-2026-005",
+        "articleTitle": "《山脊缆车试运行通知》",
+        "entryKind": "standard",
+        "entryLabel": "读者入口",
+        "startUrl": "http://127.0.0.1:8123/go/c05/start",
+        "expectedLanding": "http://127.0.0.1:8123/land/c05.html",
+        "marker": "MARK-C05-OK05",
+        "exactLanding": "http://127.0.0.1:8123/land/c05.html",
+        "actualMarker": "MARK-C05-OK05",
+        "verdict": "match",
+        "hops": [
+          {
+            "url": "http://127.0.0.1:8123/go/c05/start",
+            "kind": "start",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/go/c05/hop",
+            "kind": "redirect",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/land/c05.html",
+            "kind": "landing",
+            "status": 302
+          }
+        ],
+        "durationMs": 42.7,
+        "closed": true
+      },
+      {
+        "chainKey": "c06",
+        "registryId": 6,
+        "batchKey": "challenge",
+        "runId": "BATCH-CHALLENGE-mxgddsqw",
+        "docId": "ART-2026-006",
+        "articleTitle": "《银杏大道最佳观赏期》",
+        "entryKind": "standard",
+        "entryLabel": "读者入口",
+        "startUrl": "http://127.0.0.1:8123/go/c06/start",
+        "expectedLanding": "http://127.0.0.1:8123/land/c06.html",
+        "marker": "MARK-C06-OK06",
+        "exactLanding": "http://127.0.0.1:8123/land/c06.html",
+        "actualMarker": "MARK-C06-OK06",
+        "verdict": "match",
+        "hops": [
+          {
+            "url": "http://127.0.0.1:8123/go/c06/start",
+            "kind": "start",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/go/c06/hop",
+            "kind": "redirect",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/land/c06.html",
+            "kind": "landing",
+            "status": 302
+          }
+        ],
+        "durationMs": 49.6,
+        "closed": true
+      },
+      {
+        "chainKey": "c07",
+        "registryId": 7,
+        "batchKey": "challenge",
+        "runId": "BATCH-CHALLENGE-mxgddsqw",
+        "docId": "ART-2026-007",
+        "articleTitle": "《溪谷木桥通行提示》",
+        "entryKind": "standard",
+        "entryLabel": "读者入口",
+        "startUrl": "http://127.0.0.1:8123/go/c07/start",
+        "expectedLanding": "http://127.0.0.1:8123/land/c07.html",
+        "marker": "MARK-C07-OK07",
+        "exactLanding": "http://127.0.0.1:8123/land/c07.html",
+        "actualMarker": "MARK-C07-OK07",
+        "verdict": "match",
+        "hops": [
+          {
+            "url": "http://127.0.0.1:8123/go/c07/start",
+            "kind": "start",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/go/c07/hop",
+            "kind": "redirect",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/land/c07.html",
+            "kind": "landing",
+            "status": 302
+          }
+        ],
+        "durationMs": 51.1,
+        "closed": true
+      },
+      {
+        "chainKey": "c08",
+        "registryId": 8,
+        "batchKey": "challenge",
+        "runId": "BATCH-CHALLENGE-mxgddsqw",
+        "docId": "ART-2026-008",
+        "articleTitle": "《云雾营地预约指南》",
+        "entryKind": "standard",
+        "entryLabel": "读者入口",
+        "startUrl": "http://127.0.0.1:8123/go/c08/start",
+        "expectedLanding": "http://127.0.0.1:8123/land/c08.html",
+        "marker": "MARK-C08-OK08",
+        "exactLanding": "http://127.0.0.1:8123/land/c08.html",
+        "actualMarker": "MARK-C08-OK08",
+        "verdict": "match",
+        "hops": [
+          {
+            "url": "http://127.0.0.1:8123/go/c08/start",
+            "kind": "start",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/go/c08/hop",
+            "kind": "redirect",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/land/c08.html",
+            "kind": "landing",
+            "status": 302
+          }
+        ],
+        "durationMs": 52.1,
+        "closed": true
+      },
+      {
+        "chainKey": "c09",
+        "registryId": 9,
+        "batchKey": "challenge",
+        "runId": "BATCH-CHALLENGE-mxgddsqw",
+        "docId": "ART-2026-009",
+        "articleTitle": "《古道碑刻保护进展》",
+        "entryKind": "standard",
+        "entryLabel": "读者入口",
+        "startUrl": "http://127.0.0.1:8123/go/c09/start",
+        "expectedLanding": "http://127.0.0.1:8123/land/c09.html",
+        "marker": "MARK-C09-OK09",
+        "exactLanding": "http://127.0.0.1:8123/land/c09.html",
+        "actualMarker": "MARK-C09-OK09",
+        "verdict": "match",
+        "hops": [
+          {
+            "url": "http://127.0.0.1:8123/go/c09/start",
+            "kind": "start",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/go/c09/hop",
+            "kind": "redirect",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/land/c09.html",
+            "kind": "landing",
+            "status": 302
+          }
+        ],
+        "durationMs": 63.5,
+        "closed": true
+      },
+      {
+        "chainKey": "c10",
+        "registryId": 10,
+        "batchKey": "challenge",
+        "runId": "BATCH-CHALLENGE-mxgddsqw",
+        "docId": "ART-2026-010",
+        "articleTitle": "《湿地观鸟季节报》",
+        "entryKind": "standard",
+        "entryLabel": "读者入口",
+        "startUrl": "http://127.0.0.1:8123/go/c10/start",
+        "expectedLanding": "http://127.0.0.1:8123/land/c10.html",
+        "marker": "MARK-C10-OK10",
+        "exactLanding": "http://127.0.0.1:8123/land/c10.html",
+        "actualMarker": "MARK-C10-OK10",
+        "verdict": "match",
+        "hops": [
+          {
+            "url": "http://127.0.0.1:8123/go/c10/start",
+            "kind": "start",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/go/c10/hop",
+            "kind": "redirect",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/land/c10.html",
+            "kind": "landing",
+            "status": 302
+          }
+        ],
+        "durationMs": 54.6,
+        "closed": true
+      },
+      {
+        "chainKey": "c11",
+        "registryId": 11,
+        "batchKey": "challenge",
+        "runId": "BATCH-CHALLENGE-mxgddsqw",
+        "docId": "ART-2026-011",
+        "articleTitle": "《竹海环线导览更新》",
+        "entryKind": "standard",
+        "entryLabel": "读者入口",
+        "startUrl": "http://127.0.0.1:8123/go/c11/start",
+        "expectedLanding": "http://127.0.0.1:8123/land/c11.html",
+        "marker": "MARK-C11-OK11",
+        "exactLanding": "http://127.0.0.1:8123/land/c11.html",
+        "actualMarker": "MARK-C11-OK11",
+        "verdict": "match",
+        "hops": [
+          {
+            "url": "http://127.0.0.1:8123/go/c11/start",
+            "kind": "start",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/go/c11/hop",
+            "kind": "redirect",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/land/c11.html",
+            "kind": "landing",
+            "status": 302
+          }
+        ],
+        "durationMs": 55.4,
+        "closed": true
+      },
+      {
+        "chainKey": "c12",
+        "registryId": 12,
+        "batchKey": "challenge",
+        "runId": "BATCH-CHALLENGE-mxgddsqw",
+        "docId": "ART-2026-012",
+        "articleTitle": "《石桥村接驳时刻表》",
+        "entryKind": "standard",
+        "entryLabel": "读者入口",
+        "startUrl": "http://127.0.0.1:8123/go/c12/start",
+        "expectedLanding": "http://127.0.0.1:8123/land/c12.html",
+        "marker": "MARK-C12-OK12",
+        "exactLanding": "http://127.0.0.1:8123/land/c12.html",
+        "actualMarker": "MARK-C12-OK12",
+        "verdict": "match",
+        "hops": [
+          {
+            "url": "http://127.0.0.1:8123/go/c12/start",
+            "kind": "start",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/go/c12/hop",
+            "kind": "redirect",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/land/c12.html",
+            "kind": "landing",
+            "status": 302
+          }
+        ],
+        "durationMs": 56.8,
+        "closed": true
+      },
+      {
+        "chainKey": "c13",
+        "registryId": 13,
+        "batchKey": "challenge",
+        "runId": "BATCH-CHALLENGE-mxgddsqw",
+        "docId": "ART-2026-013",
+        "articleTitle": "《山顶气象站数据月报》",
+        "entryKind": "standard",
+        "entryLabel": "读者入口",
+        "startUrl": "http://127.0.0.1:8123/go/c13/start",
+        "expectedLanding": "http://127.0.0.1:8123/land/c13.html",
+        "marker": "MARK-C13-OK13",
+        "exactLanding": "http://127.0.0.1:8123/land/c13.html",
+        "actualMarker": "MARK-C13-OK13",
+        "verdict": "match",
+        "hops": [
+          {
+            "url": "http://127.0.0.1:8123/go/c13/start",
+            "kind": "start",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/go/c13/hop",
+            "kind": "redirect",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/land/c13.html",
+            "kind": "landing",
+            "status": 302
+          }
+        ],
+        "durationMs": 64.3,
+        "closed": true
+      },
+      {
+        "chainKey": "c14",
+        "registryId": 14,
+        "batchKey": "challenge",
+        "runId": "BATCH-CHALLENGE-mxgddsqw",
+        "docId": "ART-2026-014",
+        "articleTitle": "《花海节交通管制公告》",
+        "entryKind": "standard",
+        "entryLabel": "读者入口",
+        "startUrl": "http://127.0.0.1:8123/go/c14/start",
+        "expectedLanding": "http://127.0.0.1:8123/land/c14.html",
+        "marker": "MARK-C14-OK14",
+        "exactLanding": "http://127.0.0.1:8123/land/c14.html",
+        "actualMarker": "MARK-C14-OK14",
+        "verdict": "match",
+        "hops": [
+          {
+            "url": "http://127.0.0.1:8123/go/c14/start",
+            "kind": "start",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/go/c14/hop",
+            "kind": "redirect",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/land/c14.html",
+            "kind": "landing",
+            "status": 302
+          }
+        ],
+        "durationMs": 65,
+        "closed": true
+      },
+      {
+        "chainKey": "c15",
+        "registryId": 15,
+        "batchKey": "challenge",
+        "runId": "BATCH-CHALLENGE-mxgddsqw",
+        "docId": "ART-2026-015",
+        "articleTitle": "《温泉步道安全检查》",
+        "entryKind": "standard",
+        "entryLabel": "读者入口",
+        "startUrl": "http://127.0.0.1:8123/go/c15/start",
+        "expectedLanding": "http://127.0.0.1:8123/land/c15.html",
+        "marker": "MARK-C15-OK15",
+        "exactLanding": "http://127.0.0.1:8123/land/c15.html",
+        "actualMarker": "MARK-C15-OK15",
+        "verdict": "match",
+        "hops": [
+          {
+            "url": "http://127.0.0.1:8123/go/c15/start",
+            "kind": "start",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/go/c15/hop",
+            "kind": "redirect",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/land/c15.html",
+            "kind": "landing",
+            "status": 302
+          }
+        ],
+        "durationMs": 65.9,
+        "closed": true
+      },
+      {
+        "chainKey": "c16",
+        "registryId": 16,
+        "batchKey": "challenge",
+        "runId": "BATCH-CHALLENGE-mxgddsqw",
+        "docId": "ART-2026-016",
+        "articleTitle": "《溶洞景区限流说明》",
+        "entryKind": "standard",
+        "entryLabel": "读者入口",
+        "startUrl": "http://127.0.0.1:8123/go/c16/start",
+        "expectedLanding": "http://127.0.0.1:8123/land/c16.html",
+        "marker": "MARK-C16-OK16",
+        "exactLanding": "http://127.0.0.1:8123/land/c16.html",
+        "actualMarker": "MARK-C16-OK16",
+        "verdict": "match",
+        "hops": [
+          {
+            "url": "http://127.0.0.1:8123/go/c16/start",
+            "kind": "start",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/go/c16/hop",
+            "kind": "redirect",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/land/c16.html",
+            "kind": "landing",
+            "status": 302
+          }
+        ],
+        "durationMs": 67.4,
+        "closed": true
+      },
+      {
+        "chainKey": "c17",
+        "registryId": 17,
+        "batchKey": "challenge",
+        "runId": "BATCH-CHALLENGE-mxgddsqw",
+        "docId": "ART-2026-017",
+        "articleTitle": "《红叶专线班次调整》",
+        "entryKind": "standard",
+        "entryLabel": "读者入口",
+        "startUrl": "http://127.0.0.1:8123/go/c17/start",
+        "expectedLanding": "http://127.0.0.1:8123/land/c17.html",
+        "marker": "MARK-C17-OK17",
+        "exactLanding": "http://127.0.0.1:8123/land/c17.html",
+        "actualMarker": "MARK-C17-OK17",
+        "verdict": "match",
+        "hops": [
+          {
+            "url": "http://127.0.0.1:8123/go/c17/start",
+            "kind": "start",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/go/c17/hop",
+            "kind": "redirect",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/land/c17.html",
+            "kind": "landing",
+            "status": 302
+          }
+        ],
+        "durationMs": 66.4,
+        "closed": true
+      },
+      {
+        "chainKey": "c18",
+        "registryId": 18,
+        "batchKey": "challenge",
+        "runId": "BATCH-CHALLENGE-mxgddsqw",
+        "docId": "ART-2026-018",
+        "articleTitle": "《湖畔日出观测指南》",
+        "entryKind": "standard",
+        "entryLabel": "读者入口",
+        "startUrl": "http://127.0.0.1:8123/go/c18/start",
+        "expectedLanding": "http://127.0.0.1:8123/land/c18.html",
+        "marker": "MARK-C18-OK18",
+        "exactLanding": "http://127.0.0.1:8123/land/c18.html",
+        "actualMarker": "MARK-C18-OK18",
+        "verdict": "match",
+        "hops": [
+          {
+            "url": "http://127.0.0.1:8123/go/c18/start",
+            "kind": "start",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/go/c18/hop",
+            "kind": "redirect",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/land/c18.html",
+            "kind": "landing",
+            "status": 302
+          }
+        ],
+        "durationMs": 68,
+        "closed": true
+      },
+      {
+        "chainKey": "c19",
+        "registryId": 19,
+        "batchKey": "challenge",
+        "runId": "BATCH-CHALLENGE-mxgddsqw",
+        "docId": "ART-2026-019",
+        "articleTitle": "《森林消防演练通告》",
+        "entryKind": "standard",
+        "entryLabel": "读者入口",
+        "startUrl": "http://127.0.0.1:8123/go/c19/start",
+        "expectedLanding": "http://127.0.0.1:8123/land/c19.html",
+        "marker": "MARK-C19-OK19",
+        "exactLanding": "http://127.0.0.1:8123/land/c19.html",
+        "actualMarker": "MARK-C19-OK19",
+        "verdict": "match",
+        "hops": [
+          {
+            "url": "http://127.0.0.1:8123/go/c19/start",
+            "kind": "start",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/go/c19/hop",
+            "kind": "redirect",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/land/c19.html",
+            "kind": "landing",
+            "status": 302
+          }
+        ],
+        "durationMs": 69.8,
+        "closed": true
+      },
+      {
+        "chainKey": "c20",
+        "registryId": 20,
+        "batchKey": "challenge",
+        "runId": "BATCH-CHALLENGE-mxgddsqw",
+        "docId": "ART-2026-020",
+        "articleTitle": "《步道标识更换记录》",
+        "entryKind": "standard",
+        "entryLabel": "读者入口",
+        "startUrl": "http://127.0.0.1:8123/go/c20/start",
+        "expectedLanding": "http://127.0.0.1:8123/land/c20.html",
+        "marker": "MARK-C20-OK20",
+        "exactLanding": "http://127.0.0.1:8123/land/c20.html",
+        "actualMarker": "MARK-C20-OK20",
+        "verdict": "match",
+        "hops": [
+          {
+            "url": "http://127.0.0.1:8123/go/c20/start",
+            "kind": "start",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/go/c20/hop",
+            "kind": "redirect",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/land/c20.html",
+            "kind": "landing",
+            "status": 302
+          }
+        ],
+        "durationMs": 68.7,
+        "closed": true
+      },
+      {
+        "chainKey": "c21",
+        "registryId": 21,
+        "batchKey": "challenge",
+        "runId": "BATCH-CHALLENGE-mxgddsqw",
+        "docId": "ART-2026-021",
+        "articleTitle": "《茶山步道采茶季提示》",
+        "entryKind": "standard",
+        "entryLabel": "读者入口",
+        "startUrl": "http://127.0.0.1:8123/go/c21/start",
+        "expectedLanding": "http://127.0.0.1:8123/land/c21.html",
+        "marker": "MARK-C21-OK21",
+        "exactLanding": "http://127.0.0.1:8123/land/c21.html",
+        "actualMarker": "MARK-C21-OK21",
+        "verdict": "match",
+        "hops": [
+          {
+            "url": "http://127.0.0.1:8123/go/c21/start",
+            "kind": "start",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/go/c21/hop",
+            "kind": "redirect",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/land/c21.html",
+            "kind": "landing",
+            "status": 302
+          }
+        ],
+        "durationMs": 71.8,
+        "closed": true
+      },
+      {
+        "chainKey": "c22",
+        "registryId": 22,
+        "batchKey": "challenge",
+        "runId": "BATCH-CHALLENGE-mxgddsqw",
+        "docId": "ART-2026-022",
+        "articleTitle": "《峡谷漂流开漂公告》",
+        "entryKind": "standard",
+        "entryLabel": "读者入口",
+        "startUrl": "http://127.0.0.1:8123/go/c22/start",
+        "expectedLanding": "http://127.0.0.1:8123/land/c22.html",
+        "marker": "MARK-C22-OK22",
+        "exactLanding": "http://127.0.0.1:8123/land/c22.html",
+        "actualMarker": "MARK-C22-OK22",
+        "verdict": "match",
+        "hops": [
+          {
+            "url": "http://127.0.0.1:8123/go/c22/start",
+            "kind": "start",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/go/c22/hop",
+            "kind": "redirect",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/land/c22.html",
+            "kind": "landing",
+            "status": 302
+          }
+        ],
+        "durationMs": 70.7,
+        "closed": true
+      },
+      {
+        "chainKey": "c23",
+        "registryId": 23,
+        "batchKey": "challenge",
+        "runId": "BATCH-CHALLENGE-mxgddsqw",
+        "docId": "ART-2026-023",
+        "articleTitle": "《古城墙灯光秀安排》",
+        "entryKind": "standard",
+        "entryLabel": "读者入口",
+        "startUrl": "http://127.0.0.1:8123/go/c23/start",
+        "expectedLanding": "http://127.0.0.1:8123/land/c23.html",
+        "marker": "MARK-C23-OK23",
+        "exactLanding": "http://127.0.0.1:8123/land/c23.html",
+        "actualMarker": "MARK-C23-OK23",
+        "verdict": "match",
+        "hops": [
+          {
+            "url": "http://127.0.0.1:8123/go/c23/start",
+            "kind": "start",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/go/c23/hop",
+            "kind": "redirect",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/land/c23.html",
+            "kind": "landing",
+            "status": 302
+          }
+        ],
+        "durationMs": 80.3,
+        "closed": true
+      },
+      {
+        "chainKey": "c24",
+        "registryId": 24,
+        "batchKey": "challenge",
+        "runId": "BATCH-CHALLENGE-mxgddsqw",
+        "docId": "ART-2026-024",
+        "articleTitle": "《驿站服务时间更新》",
+        "entryKind": "standard",
+        "entryLabel": "读者入口",
+        "startUrl": "http://127.0.0.1:8123/go/c24/start",
+        "expectedLanding": "http://127.0.0.1:8123/land/c24.html",
+        "marker": "MARK-C24-OK24",
+        "exactLanding": "http://127.0.0.1:8123/land/c24.html",
+        "actualMarker": "MARK-C24-OK24",
+        "verdict": "match",
+        "hops": [
+          {
+            "url": "http://127.0.0.1:8123/go/c24/start",
+            "kind": "start",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/go/c24/hop",
+            "kind": "redirect",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/land/c24.html",
+            "kind": "landing",
+            "status": 302
+          }
+        ],
+        "durationMs": 72.3,
+        "closed": true
+      },
+      {
+        "chainKey": "c25",
+        "registryId": 25,
+        "batchKey": "challenge",
+        "runId": "BATCH-CHALLENGE-mxgddsqw",
+        "docId": "ART-2026-025",
+        "articleTitle": "《生态步道志愿者招募》",
+        "entryKind": "standard",
+        "entryLabel": "读者入口",
+        "startUrl": "http://127.0.0.1:8123/go/c25/start",
+        "expectedLanding": "http://127.0.0.1:8123/land/c25.html",
+        "marker": "MARK-C25-OK25",
+        "exactLanding": "http://127.0.0.1:8123/land/c25.html",
+        "actualMarker": "MARK-C25-OK25",
+        "verdict": "match",
+        "hops": [
+          {
+            "url": "http://127.0.0.1:8123/go/c25/start",
+            "kind": "start",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/go/c25/hop",
+            "kind": "redirect",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/land/c25.html",
+            "kind": "landing",
+            "status": 302
+          }
+        ],
+        "durationMs": 81.5,
+        "closed": true
+      },
+      {
+        "chainKey": "c26",
+        "registryId": 26,
+        "batchKey": "challenge",
+        "runId": "BATCH-CHALLENGE-mxgddsqw",
+        "docId": "ART-2026-026",
+        "articleTitle": "《北岭步道秋季开放指南（桌面版）》",
+        "entryKind": "desktop",
+        "entryLabel": "桌面读者入口",
+        "startUrl": "http://127.0.0.1:8123/go/art26-desktop/start",
+        "expectedLanding": "http://127.0.0.1:8123/land/art26-desktop.html",
+        "marker": "MARK-ART26-DESKTOP-7Q",
+        "exactLanding": "http://127.0.0.1:8123/land/art26-desktop.html",
+        "actualMarker": "MARK-ART26-DESKTOP-7Q",
+        "verdict": "match",
+        "hops": [
+          {
+            "url": "http://127.0.0.1:8123/go/art26-desktop/start",
+            "kind": "start",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/go/art26-desktop/hop",
+            "kind": "redirect",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/land/art26-desktop.html",
+            "kind": "landing",
+            "status": 302
+          }
+        ],
+        "durationMs": 82.3,
+        "closed": true
+      },
+      {
+        "chainKey": "c27",
+        "registryId": 27,
+        "batchKey": "challenge",
+        "runId": "BATCH-CHALLENGE-mxgddsqw",
+        "docId": "ART-2026-026",
+        "articleTitle": "《北岭步道秋季开放指南（移动版）》",
+        "entryKind": "mobile",
+        "entryLabel": "移动读者入口",
+        "startUrl": "http://127.0.0.1:8123/go/art26-mobile/start",
+        "expectedLanding": "http://127.0.0.1:8123/land/art26-mobile.html",
+        "marker": "MARK-ART26-MOBILE-9K",
+        "exactLanding": "http://127.0.0.1:8123/land/art26-mobile-wrong.html",
+        "actualMarker": "MARK-ART26-MOBILE-WRONG-3X",
+        "verdict": "mismatch",
+        "reason": "落点不一致：登记 http://127.0.0.1:8123/land/art26-mobile.html，实际 http://127.0.0.1:8123/land/art26-mobile-wrong.html；固定标记不一致：登记 MARK-ART26-MOBILE-9K，实际 MARK-ART26-MOBILE-WRONG-3X",
+        "hops": [
+          {
+            "url": "http://127.0.0.1:8123/go/art26-mobile/start",
+            "kind": "start",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/go/art26-mobile/hop",
+            "kind": "redirect",
+            "status": 302
+          },
+          {
+            "url": "http://127.0.0.1:8123/land/art26-mobile-wrong.html",
+            "kind": "landing",
+            "status": 302
+          }
+        ],
+        "durationMs": 83.2,
+        "closed": false
+      }
+    ],
+    "articles": [
+      {
+        "docId": "ART-2026-001",
+        "title": "《北岭步道秋季巡检通讯》",
+        "totalEntries": 1,
+        "verifiedEntries": 1,
+        "pendingEntries": 0,
+        "complete": true,
+        "verifiedLabels": [
+          "读者入口（c01）"
+        ],
+        "pendingLabels": []
+      },
+      {
+        "docId": "ART-2026-002",
+        "title": "《河谷观景台开放公告》",
+        "totalEntries": 1,
+        "verifiedEntries": 1,
+        "pendingEntries": 0,
+        "complete": true,
+        "verifiedLabels": [
+          "读者入口（c02）"
+        ],
+        "pendingLabels": []
+      },
+      {
+        "docId": "ART-2026-003",
+        "title": "《松涛林道养护报告》",
+        "totalEntries": 1,
+        "verifiedEntries": 1,
+        "pendingEntries": 0,
+        "complete": true,
+        "verifiedLabels": [
+          "读者入口（c03）"
+        ],
+        "pendingLabels": []
+      },
+      {
+        "docId": "ART-2026-004",
+        "title": "《湖滨栈道修缮纪实》",
+        "totalEntries": 1,
+        "verifiedEntries": 1,
+        "pendingEntries": 0,
+        "complete": true,
+        "verifiedLabels": [
+          "读者入口（c04）"
+        ],
+        "pendingLabels": []
+      },
+      {
+        "docId": "ART-2026-005",
+        "title": "《山脊缆车试运行通知》",
+        "totalEntries": 1,
+        "verifiedEntries": 1,
+        "pendingEntries": 0,
+        "complete": true,
+        "verifiedLabels": [
+          "读者入口（c05）"
+        ],
+        "pendingLabels": []
+      },
+      {
+        "docId": "ART-2026-006",
+        "title": "《银杏大道最佳观赏期》",
+        "totalEntries": 1,
+        "verifiedEntries": 1,
+        "pendingEntries": 0,
+        "complete": true,
+        "verifiedLabels": [
+          "读者入口（c06）"
+        ],
+        "pendingLabels": []
+      },
+      {
+        "docId": "ART-2026-007",
+        "title": "《溪谷木桥通行提示》",
+        "totalEntries": 1,
+        "verifiedEntries": 1,
+        "pendingEntries": 0,
+        "complete": true,
+        "verifiedLabels": [
+          "读者入口（c07）"
+        ],
+        "pendingLabels": []
+      },
+      {
+        "docId": "ART-2026-008",
+        "title": "《云雾营地预约指南》",
+        "totalEntries": 1,
+        "verifiedEntries": 1,
+        "pendingEntries": 0,
+        "complete": true,
+        "verifiedLabels": [
+          "读者入口（c08）"
+        ],
+        "pendingLabels": []
+      },
+      {
+        "docId": "ART-2026-009",
+        "title": "《古道碑刻保护进展》",
+        "totalEntries": 1,
+        "verifiedEntries": 1,
+        "pendingEntries": 0,
+        "complete": true,
+        "verifiedLabels": [
+          "读者入口（c09）"
+        ],
+        "pendingLabels": []
+      },
+      {
+        "docId": "ART-2026-010",
+        "title": "《湿地观鸟季节报》",
+        "totalEntries": 1,
+        "verifiedEntries": 1,
+        "pendingEntries": 0,
+        "complete": true,
+        "verifiedLabels": [
+          "读者入口（c10）"
+        ],
+        "pendingLabels": []
+      },
+      {
+        "docId": "ART-2026-011",
+        "title": "《竹海环线导览更新》",
+        "totalEntries": 1,
+        "verifiedEntries": 1,
+        "pendingEntries": 0,
+        "complete": true,
+        "verifiedLabels": [
+          "读者入口（c11）"
+        ],
+        "pendingLabels": []
+      },
+      {
+        "docId": "ART-2026-012",
+        "title": "《石桥村接驳时刻表》",
+        "totalEntries": 1,
+        "verifiedEntries": 1,
+        "pendingEntries": 0,
+        "complete": true,
+        "verifiedLabels": [
+          "读者入口（c12）"
+        ],
+        "pendingLabels": []
+      },
+      {
+        "docId": "ART-2026-013",
+        "title": "《山顶气象站数据月报》",
+        "totalEntries": 1,
+        "verifiedEntries": 1,
+        "pendingEntries": 0,
+        "complete": true,
+        "verifiedLabels": [
+          "读者入口（c13）"
+        ],
+        "pendingLabels": []
+      },
+      {
+        "docId": "ART-2026-014",
+        "title": "《花海节交通管制公告》",
+        "totalEntries": 1,
+        "verifiedEntries": 1,
+        "pendingEntries": 0,
+        "complete": true,
+        "verifiedLabels": [
+          "读者入口（c14）"
+        ],
+        "pendingLabels": []
+      },
+      {
+        "docId": "ART-2026-015",
+        "title": "《温泉步道安全检查》",
+        "totalEntries": 1,
+        "verifiedEntries": 1,
+        "pendingEntries": 0,
+        "complete": true,
+        "verifiedLabels": [
+          "读者入口（c15）"
+        ],
+        "pendingLabels": []
+      },
+      {
+        "docId": "ART-2026-016",
+        "title": "《溶洞景区限流说明》",
+        "totalEntries": 1,
+        "verifiedEntries": 1,
+        "pendingEntries": 0,
+        "complete": true,
+        "verifiedLabels": [
+          "读者入口（c16）"
+        ],
+        "pendingLabels": []
+      },
+      {
+        "docId": "ART-2026-017",
+        "title": "《红叶专线班次调整》",
+        "totalEntries": 1,
+        "verifiedEntries": 1,
+        "pendingEntries": 0,
+        "complete": true,
+        "verifiedLabels": [
+          "读者入口（c17）"
+        ],
+        "pendingLabels": []
+      },
+      {
+        "docId": "ART-2026-018",
+        "title": "《湖畔日出观测指南》",
+        "totalEntries": 1,
+        "verifiedEntries": 1,
+        "pendingEntries": 0,
+        "complete": true,
+        "verifiedLabels": [
+          "读者入口（c18）"
+        ],
+        "pendingLabels": []
+      },
+      {
+        "docId": "ART-2026-019",
+        "title": "《森林消防演练通告》",
+        "totalEntries": 1,
+        "verifiedEntries": 1,
+        "pendingEntries": 0,
+        "complete": true,
+        "verifiedLabels": [
+          "读者入口（c19）"
+        ],
+        "pendingLabels": []
+      },
+      {
+        "docId": "ART-2026-020",
+        "title": "《步道标识更换记录》",
+        "totalEntries": 1,
+        "verifiedEntries": 1,
+        "pendingEntries": 0,
+        "complete": true,
+        "verifiedLabels": [
+          "读者入口（c20）"
+        ],
+        "pendingLabels": []
+      },
+      {
+        "docId": "ART-2026-021",
+        "title": "《茶山步道采茶季提示》",
+        "totalEntries": 1,
+        "verifiedEntries": 1,
+        "pendingEntries": 0,
+        "complete": true,
+        "verifiedLabels": [
+          "读者入口（c21）"
+        ],
+        "pendingLabels": []
+      },
+      {
+        "docId": "ART-2026-022",
+        "title": "《峡谷漂流开漂公告》",
+        "totalEntries": 1,
+        "verifiedEntries": 1,
+        "pendingEntries": 0,
+        "complete": true,
+        "verifiedLabels": [
+          "读者入口（c22）"
+        ],
+        "pendingLabels": []
+      },
+      {
+        "docId": "ART-2026-023",
+        "title": "《古城墙灯光秀安排》",
+        "totalEntries": 1,
+        "verifiedEntries": 1,
+        "pendingEntries": 0,
+        "complete": true,
+        "verifiedLabels": [
+          "读者入口（c23）"
+        ],
+        "pendingLabels": []
+      },
+      {
+        "docId": "ART-2026-024",
+        "title": "《驿站服务时间更新》",
+        "totalEntries": 1,
+        "verifiedEntries": 1,
+        "pendingEntries": 0,
+        "complete": true,
+        "verifiedLabels": [
+          "读者入口（c24）"
+        ],
+        "pendingLabels": []
+      },
+      {
+        "docId": "ART-2026-025",
+        "title": "《生态步道志愿者招募》",
+        "totalEntries": 1,
+        "verifiedEntries": 1,
+        "pendingEntries": 0,
+        "complete": true,
+        "verifiedLabels": [
+          "读者入口（c25）"
+        ],
+        "pendingLabels": []
+      },
+      {
+        "docId": "ART-2026-026",
+        "title": "《北岭步道秋季开放指南》",
+        "totalEntries": 2,
+        "verifiedEntries": 1,
+        "pendingEntries": 1,
+        "complete": false,
+        "verifiedLabels": [
+          "桌面读者入口（c26）"
+        ],
+        "pendingLabels": [
+          "移动读者入口（c27）"
+        ]
+      }
+    ]
+  }
+]

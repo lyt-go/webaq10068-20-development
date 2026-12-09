@@ -1,0 +1,23 @@
+[
+  {
+    "url": "http://127.0.0.1:8123/land/art26-mobile-wrong.html",
+    "docId": "ART-2026-026",
+    "message": "目标URL是不符链 c27（稿件 ART-2026-026 的移动读者入口）实际去到的页面；该链落点与登记不符、保持待核，不能用于交班确认",
+    "status": "草稿",
+    "rejected": true
+  },
+  {
+    "url": "http://127.0.0.1:8123/land/c01.html",
+    "docId": "ART-2026-026",
+    "message": "导航记录稿件标识为 ART-2026-026，而该确切落点属于稿件 ART-2026-001 的链 c01；借用另一条链的结果不能办结",
+    "status": "草稿",
+    "rejected": true
+  },
+  {
+    "url": "http://127.0.0.1:8123/land/art26-mobile.html",
+    "docId": "ART-2026-026",
+    "message": "目标URL是不符链 c27 登记的预期落点，但该链真实跳转结果与登记不符、未通过核对，不能据此确认导航",
+    "status": "草稿",
+    "rejected": true
+  }
+]

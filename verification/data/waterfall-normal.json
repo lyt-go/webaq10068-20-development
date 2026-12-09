@@ -1,0 +1,230 @@
+{
+  "generatedAt": "2026-12-09T16:56:08.738Z",
+  "overlap": null,
+  "chainOrder": {
+    "n01": {
+      "ok": true,
+      "hops": [
+        "start",
+        "hop",
+        "landing"
+      ],
+      "steps": [
+        {
+          "hop": "start",
+          "url": "http://127.0.0.1:8123/go/n01/start",
+          "seq": 18,
+          "status": 302
+        },
+        {
+          "hop": "hop",
+          "url": "http://127.0.0.1:8123/go/n01/hop",
+          "seq": 21,
+          "status": 302
+        },
+        {
+          "hop": "landing",
+          "url": "http://127.0.0.1:8123/land/n01.html",
+          "seq": 24,
+          "status": 200
+        }
+      ]
+    },
+    "n02": {
+      "ok": true,
+      "hops": [
+        "start",
+        "hop",
+        "landing"
+      ],
+      "steps": [
+        {
+          "hop": "start",
+          "url": "http://127.0.0.1:8123/go/n02/start",
+          "seq": 19,
+          "status": 302
+        },
+        {
+          "hop": "hop",
+          "url": "http://127.0.0.1:8123/go/n02/hop",
+          "seq": 22,
+          "status": 302
+        },
+        {
+          "hop": "landing",
+          "url": "http://127.0.0.1:8123/land/n02.html",
+          "seq": 25,
+          "status": 200
+        }
+      ]
+    },
+    "n03": {
+      "ok": true,
+      "hops": [
+        "start",
+        "hop",
+        "landing"
+      ],
+      "steps": [
+        {
+          "hop": "start",
+          "url": "http://127.0.0.1:8123/go/n03/start",
+          "seq": 20,
+          "status": 302
+        },
+        {
+          "hop": "hop",
+          "url": "http://127.0.0.1:8123/go/n03/hop",
+          "seq": 23,
+          "status": 302
+        },
+        {
+          "hop": "landing",
+          "url": "http://127.0.0.1:8123/land/n03.html",
+          "seq": 26,
+          "status": 200
+        }
+      ]
+    }
+  },
+  "requests": [
+    {
+      "requestId": "2508.9",
+      "status": 302,
+      "url": "http://127.0.0.1:8123/go/n01/start",
+      "sentTimestamp": 3969.632613,
+      "sentSeq": 18,
+      "responseTimestamp": 3969.643152,
+      "responseStatus": 302,
+      "responseSeq": 21,
+      "responseKind": "next-hop-proxy",
+      "fromDiskCache": false,
+      "fromPrefetchCache": false,
+      "chain": "n01",
+      "hop": "start"
+    },
+    {
+      "requestId": "2508.10",
+      "status": 302,
+      "url": "http://127.0.0.1:8123/go/n02/start",
+      "sentTimestamp": 3969.632766,
+      "sentSeq": 19,
+      "responseTimestamp": 3969.643277,
+      "responseStatus": 302,
+      "responseSeq": 22,
+      "responseKind": "next-hop-proxy",
+      "fromDiskCache": false,
+      "fromPrefetchCache": false,
+      "chain": "n02",
+      "hop": "start"
+    },
+    {
+      "requestId": "2508.11",
+      "status": 302,
+      "url": "http://127.0.0.1:8123/go/n03/start",
+      "sentTimestamp": 3969.632843,
+      "sentSeq": 20,
+      "responseTimestamp": 3969.643352,
+      "responseStatus": 302,
+      "responseSeq": 23,
+      "responseKind": "next-hop-proxy",
+      "fromDiskCache": false,
+      "fromPrefetchCache": false,
+      "chain": "n03",
+      "hop": "start"
+    },
+    {
+      "requestId": "2508.9",
+      "status": 302,
+      "url": "http://127.0.0.1:8123/go/n01/hop",
+      "sentTimestamp": 3969.643152,
+      "sentSeq": 21,
+      "responseTimestamp": 3969.64444,
+      "responseStatus": 302,
+      "responseSeq": 24,
+      "responseKind": "next-hop-proxy",
+      "fromDiskCache": false,
+      "fromPrefetchCache": false,
+      "chain": "n01",
+      "hop": "hop"
+    },
+    {
+      "requestId": "2508.10",
+      "status": 302,
+      "url": "http://127.0.0.1:8123/go/n02/hop",
+      "sentTimestamp": 3969.643277,
+      "sentSeq": 22,
+      "responseTimestamp": 3969.645152,
+      "responseStatus": 302,
+      "responseSeq": 25,
+      "responseKind": "next-hop-proxy",
+      "fromDiskCache": false,
+      "fromPrefetchCache": false,
+      "chain": "n02",
+      "hop": "hop"
+    },
+    {
+      "requestId": "2508.11",
+      "status": 302,
+      "url": "http://127.0.0.1:8123/go/n03/hop",
+      "sentTimestamp": 3969.643352,
+      "sentSeq": 23,
+      "responseTimestamp": 3969.645338,
+      "responseStatus": 302,
+      "responseSeq": 26,
+      "responseKind": "next-hop-proxy",
+      "fromDiskCache": false,
+      "fromPrefetchCache": false,
+      "chain": "n03",
+      "hop": "hop"
+    },
+    {
+      "requestId": "2508.9",
+      "status": 200,
+      "url": "http://127.0.0.1:8123/land/n01.html",
+      "sentTimestamp": 3969.64444,
+      "sentSeq": 24,
+      "responseTimestamp": 3969.649741,
+      "responseStatus": 200,
+      "responseSeq": 30,
+      "responseKind": "responseReceived",
+      "fromDiskCache": false,
+      "fromPrefetchCache": false,
+      "chain": "n01",
+      "hop": "landing",
+      "page": "n01"
+    },
+    {
+      "requestId": "2508.10",
+      "status": 200,
+      "url": "http://127.0.0.1:8123/land/n02.html",
+      "sentTimestamp": 3969.645152,
+      "sentSeq": 25,
+      "responseTimestamp": 3969.649611,
+      "responseStatus": 200,
+      "responseSeq": 29,
+      "responseKind": "responseReceived",
+      "fromDiskCache": false,
+      "fromPrefetchCache": false,
+      "chain": "n02",
+      "hop": "landing",
+      "page": "n02"
+    },
+    {
+      "requestId": "2508.11",
+      "status": 200,
+      "url": "http://127.0.0.1:8123/land/n03.html",
+      "sentTimestamp": 3969.645338,
+      "sentSeq": 26,
+      "responseTimestamp": 3969.647541,
+      "responseStatus": 200,
+      "responseSeq": 27,
+      "responseKind": "responseReceived",
+      "fromDiskCache": false,
+      "fromPrefetchCache": false,
+      "chain": "n03",
+      "hop": "landing",
+      "page": "n03"
+    }
+  ]
+}

@@ -6,6 +6,14 @@
         <p class="page-desc">{{ meta.desc }}</p>
       </div>
       <div class="page-actions">
+        <RouterLink
+          v-if="meta.key === 'redirect'"
+          class="btn primary"
+          data-testid="open-redirect-batch"
+          to="/redirect-batch"
+        >
+          批量追踪（发布值班）
+        </RouterLink>
         <button class="btn primary" data-testid="open-create" type="button" @click="openCreate">
           登记{{ meta.entity }}
         </button>

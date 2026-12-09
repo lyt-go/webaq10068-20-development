@@ -1,0 +1,35 @@
+[
+  {
+    "registryId": 101,
+    "chainKey": "n01",
+    "verdict": "match",
+    "closed": false,
+    "expected": "http://127.0.0.1:8123/land/n01.html",
+    "actual": "http://127.0.0.1:8123/land/n01.html",
+    "marker": "MARK-N01-OK01→MARK-N01-OK01",
+    "verdictText": "预期=实际 · 匹配真实请求路径（3 段）start http://127.0.0.1:8123/go/n01/startredirect http://127.0.0.1:8123/go/n01/hoplanding http://127.0.0.1:8123/land/n01.html",
+    "stateText": "已核对·可办结办结"
+  },
+  {
+    "registryId": 102,
+    "chainKey": "n02",
+    "verdict": "match",
+    "closed": false,
+    "expected": "http://127.0.0.1:8123/land/n02.html",
+    "actual": "http://127.0.0.1:8123/land/n02.html",
+    "marker": "MARK-N02-OK02→MARK-N02-OK02",
+    "verdictText": "预期=实际 · 匹配真实请求路径（3 段）start http://127.0.0.1:8123/go/n02/startredirect http://127.0.0.1:8123/go/n02/hoplanding http://127.0.0.1:8123/land/n02.html",
+    "stateText": "已核对·可办结办结"
+  },
+  {
+    "registryId": 103,
+    "chainKey": "n03",
+    "verdict": "match",
+    "closed": false,
+    "expected": "http://127.0.0.1:8123/land/n03.html",
+    "actual": "http://127.0.0.1:8123/land/n03.html",
+    "marker": "MARK-N03-OK03→MARK-N03-OK03",
+    "verdictText": "预期=实际 · 匹配真实请求路径（3 段）start http://127.0.0.1:8123/go/n03/startredirect http://127.0.0.1:8123/go/n03/hoplanding http://127.0.0.1:8123/land/n03.html",
+    "stateText": "已核对·可办结办结"
+  }
+]

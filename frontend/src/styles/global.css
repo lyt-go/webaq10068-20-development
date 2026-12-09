@@ -253,3 +253,60 @@ h2 {
 }
 .status-legend { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 10px; font-size: 12px; color: var(--muted); }
 .legend-item { background: #eef2f7; border-radius: 999px; padding: 2px 10px; }
+
+/* ===== 重定向链批量追踪（发布值班） ===== */
+.card { background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px; margin: 14px 0; }
+.batch-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.batch-select-field { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: var(--muted); }
+.batch-select-field select { min-height: 40px; border: 1px solid #9eafa4; border-radius: 6px; padding: 6px 10px; font: inherit; background: #fff; min-width: 220px; }
+.batch-error { flex-basis: 100%; }
+.gate-panel { background: #fffdf5; border-color: #e3d3a3; }
+.gate-head { display: flex; flex-wrap: wrap; gap: 10px; align-items: baseline; justify-content: space-between; }
+.gate-state { font-size: 12px; color: #6b5410; font-family: "IBM Plex Mono", monospace; }
+.gate-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; }
+.gate-hint { font-size: 12px; color: var(--muted); flex: 1; min-width: 260px; line-height: 1.6; }
+.batch-stats .stat-value.ok { color: #15803d; }
+.batch-stats .stat-value.bad { color: #b42318; }
+.run-state { font-size: 13px; color: #344e40; margin: 6px 0 10px; }
+.batch-table .url-cell { min-width: 260px; max-width: 360px; word-break: break-all; font-family: "IBM Plex Mono", monospace; font-size: 11.5px; line-height: 1.5; }
+.batch-table .expected-cell { color: #334155; }
+.batch-table .actual-cell { color: #163e32; font-weight: 600; }
+.batch-table .marker-cell { white-space: nowrap; font-size: 12px; }
+.marker-arrow { color: var(--muted); margin: 0 4px; }
+.marker-cell code { background: #eef2f7; padding: 1px 6px; border-radius: 4px; }
+.marker-cell code.marker-ok { background: #dcfce7; color: #166534; }
+.marker-cell code.marker-bad { background: #fee2e2; color: #991b1b; }
+.cell-sub { font-size: 11.5px; color: var(--muted); margin-top: 2px; max-width: 220px; }
+.badge { display: inline-block; border-radius: 999px; padding: 2px 10px; font-size: 12px; font-weight: 600; white-space: nowrap; }
+.badge-match { background: #dcfce7; color: #166534; }
+.badge-mismatch { background: #fee2e2; color: #991b1b; }
+.badge-error { background: #ffedd5; color: #9a3412; }
+.badge-pending { background: #eef2f7; color: #475569; }
+tr.row-match > td { background: #f6fbf7; }
+tr.row-mismatch > td { background: #fef6f5; }
+tr.row-mismatch td:first-child { box-shadow: inset 4px 0 0 #b42318; }
+tr.row-match td:first-child { box-shadow: inset 4px 0 0 #16a34a; }
+.reason-text { font-size: 11.5px; color: #b42318; margin-top: 4px; line-height: 1.5; max-width: 260px; }
+.hops-detail { margin-top: 6px; font-size: 11.5px; color: var(--muted); max-width: 320px; }
+.hops-detail summary { cursor: pointer; color: var(--brand); }
+.hops-detail ol { margin: 6px 0 0; padding-left: 18px; }
+.hops-detail li { word-break: break-all; line-height: 1.6; }
+.hop-kind { display: inline-block; min-width: 52px; color: #344e40; font-weight: 600; }
+.state-pill { display: inline-block; border-radius: 6px; padding: 2px 8px; font-size: 12px; background: #eef2f7; color: #475569; }
+.state-pill.state-match, .state-pill.state-closed { background: #dcfce7; color: #166534; }
+.state-pill.state-mismatch, .state-pill.state-error { background: #fee2e2; color: #991b1b; }
+.state-pill.state-running { background: #dbeafe; color: #1d4ed8; }
+.close-one { margin-left: 8px; font-weight: 600; }
+.conclusion-card { border-left: 5px solid #175849; }
+.conclusion-card h3, .checklist-card h3, .handoff-list-card h3 { margin: 0 0 10px; font-size: 17px; }
+.conclusion-list { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; font-size: 13.5px; line-height: 1.75; }
+.conclusion-list .article-bad { background: #fef3f2; border: 1px solid #fecdca; border-radius: 8px; padding: 8px 12px; list-style: none; margin-left: -20px; }
+.conclusion-list .article-ok { color: #334e40; }
+.final-statement { margin: 14px 0 12px; padding: 12px 14px; background: #e6ede7; border-radius: 8px; font-size: 13.5px; line-height: 1.8; }
+.ok-text { color: #15803d; font-weight: 700; }
+.bad-text { color: #b42318; font-weight: 700; }
+.checklist-card .data-table td, .handoff-list-card .data-table td { font-size: 12.5px; }
+@media (max-width: 720px) {
+  .batch-toolbar .btn { width: 100%; }
+  .batch-select-field select { min-width: 0; width: 100%; }
+}
